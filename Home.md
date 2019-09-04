@@ -1,6 +1,7 @@
 # Geschichte
 * Januar 2019: OCR mittels Tesseract
 * Januar -- April 2019: Korrektur des Texts (Die Fraktur-OCR war nicht besonders gut -- sie ist auf Fließtexte eingerichtet, nicht auf Wörterbuchmaterial --, deshalb musste etwa die Hälfte wirklich von Hand erfasst werden.)
+* Mai -- August 2019: Review
 # Annotationen
 s. [[gesonderte Seite|Annotationen]] im Wiki
 # Bemerkenswertes
@@ -9,7 +10,9 @@ Der Rechtschreib-Duden war auch zu Anfang nicht eine Sammlung von Rechtschreibsc
 
 Sehr vernünftig wurden Zusammensetzungen (sowohl zusammengesetzte Substantive als auch Verben mit Vorsilben) nicht dazu verwendet, die Anzahl der Stichwörter in die Höhe zu treiben. Allerdings hat man den Eindruck, als ob damals die Verkleinerungsformen diese Rolle spielten, davon stehen sehr viele im Wörterverzeichnis. Mein Favorit ist „das Shäwlchen“.
 ## Personen
-Gerade Personennamen können zu Rechtschreibschwierigkeiten führen. Duden beschränkte sich in der 1. Auflage meist auf die einwortigen Namen, also Pilatus, Archimedes und Blaubart. Zweiteilige Personennamen sind viel seltener: Jesus Christus, Heinrich Poſthumus, Scipio Africanus und -- wer kennt ihn nicht -- Paolo Veronese. Sowohl Napoleon als auch Bonaparte sind Stichwörter.
+Gerade Personennamen können zu Rechtschreibschwierigkeiten führen. Duden beschränkte sich in der 1. Auflage meist auf die einwortigen Namen, also Pilatus, Archimedes und Blaubart. Selbst wenn Personen Vornamen haben, werden sie meist nicht erwähnt, z. B. bei Kopernikus. Zweiteilige Personennamen sind viel seltener: Jesus Christus, Heinrich Poſthumus, Scipio Africanus und -- wer kennt ihn nicht -- Paolo Veronese. Sowohl Napoleon als auch Bonaparte sind Stichwörter.
+
+Die meisten aufgeführten Namen sind jedoch Vornamen. Man muss allerdings sagen, dass man in einem Werk, das fast 140 Jahre alt ist, viel mehr altmodische Vornamen erwartet hätte -- Die vom Autor getroffene Auswahl von Namen ist aus heutiger Sicht (natürlich mit Ausnahmen) völlig normal.
 ## Fehler
 Bisher habe ich noch keinen Schreibfehler bei Stichwörtern gefunden. Andere Fehlerklassen gibt es aber schon:
 ### Flexionen
@@ -35,7 +38,7 @@ Bisher habe ich noch keinen Schreibfehler bei Stichwörtern gefunden. Andere Feh
 * Papillar-.. nach Papille,
 * Pompejaner nach Pompeji,
 * Rent-.. nach rentabel, Rentabilität,
-* Schnellläufer vor ſchnellen
+* ſchnellen nach Schnellläufer
 ### Verweise gehen fehl
 * von Schlumpe auf Schlampe
 ### Verwendete Zeichen
